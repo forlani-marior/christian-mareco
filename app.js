@@ -20,8 +20,7 @@
     window.location.assign(`https://wa.me/5492267441673?text=${encodeURIComponent(text)}`);
   });
   if ('IntersectionObserver' in window) {
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    if (!reduceMotion.matches) {
+    {
       const targets = document.querySelectorAll('.reveal');
       const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.remove('is-pending'); observer.unobserve(entry.target); } }), { rootMargin: '0px 0px -35px 0px', threshold: 0.06 });
       targets.forEach(target => { target.classList.add('is-pending'); observer.observe(target); });
@@ -30,9 +29,8 @@
       const hero = document.querySelector('.hero');
       let active = true, queued = false;
       new IntersectionObserver(entries => { active = entries[0].isIntersecting; }, { threshold: 0 }).observe(hero);
-      const update = () => { if (active && !reduceMotion.matches) image.style.transform = `translateY(${Math.min(window.scrollY * 0.14, 100)}px) scale(1.04)`; queued = false; };
+      const update = () => { if (active) image.style.transform = `translateY(${Math.min(window.scrollY * 0.14, 100)}px) scale(1.04)`; queued = false; };
       window.addEventListener('scroll', () => { if (active && !queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
-      reduceMotion.addEventListener('change', () => { if (reduceMotion.matches) { targets.forEach(target => target.classList.remove('is-pending')); image.style.transform = ''; observer.disconnect(); } });
     }
     const floating = document.querySelector('.floating-wa');
     new IntersectionObserver(entries => floating.classList.toggle('is-hidden', entries[0].isIntersecting), { threshold: 0.15 }).observe(document.querySelector('#consulta'));

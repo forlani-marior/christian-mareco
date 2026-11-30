@@ -33,7 +33,7 @@
   dialog.querySelector('.gallery-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog.addEventListener('close', () => { document.body.classList.remove('gallery-is-open'); image.removeAttribute('src'); });
-  document.querySelectorAll('video').forEach(video => {
+  document.querySelectorAll('.film-player video').forEach(video => {
     const button = video.closest('.film-player').querySelector('.film-play');
     button.addEventListener('click', () => {
       video.play().catch(() => { button.hidden = false; });
@@ -41,6 +41,6 @@
     video.addEventListener('play', () => { button.hidden = true; });
     video.addEventListener('pause', () => { button.hidden = false; });
     video.addEventListener('ended', () => { button.hidden = false; });
-    video.addEventListener('play', () => document.querySelectorAll('video').forEach(other => { if (other !== video) other.pause(); }));
+    video.addEventListener('play', () => document.querySelectorAll('.film-player video').forEach(other => { if (other !== video) other.pause(); }));
   });
 })();
