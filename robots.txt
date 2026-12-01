@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cm-mareco-piletas.serviojoaquin.chatgpt.site/sitemap.xml
+Sitemap: https://christianmareco.vercel.app/sitemap.xml

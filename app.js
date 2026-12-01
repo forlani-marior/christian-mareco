@@ -25,11 +25,11 @@
       const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.remove('is-pending'); observer.unobserve(entry.target); } }), { rootMargin: '0px 0px -35px 0px', threshold: 0.06 });
       targets.forEach(target => { target.classList.add('is-pending'); observer.observe(target); });
       document.documentElement.classList.add('motion-ready');
-      const image = document.querySelector('.hero-media img');
+      const images = document.querySelectorAll('.hero-media img');
       const hero = document.querySelector('.hero');
       let active = true, queued = false;
       new IntersectionObserver(entries => { active = entries[0].isIntersecting; }, { threshold: 0 }).observe(hero);
-      const update = () => { if (active) image.style.transform = `translateY(${Math.min(window.scrollY * 0.14, 100)}px) scale(1.04)`; queued = false; };
+      const update = () => { if (active) images.forEach(image => { image.style.transform = `translateY(${Math.min(window.scrollY * 0.14, 100)}px) scale(1.04)`; }); queued = false; };
       window.addEventListener('scroll', () => { if (active && !queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
     }
     const floating = document.querySelector('.floating-wa');
