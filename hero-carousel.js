@@ -7,7 +7,12 @@
   const pause = hero.querySelector('.hero-carousel-pause');
   let current = 0, timer, paused = false, hovering = false, visible = true;
   const load = index => {
-    const image = slides[index].querySelector('img');
+    const picture = slides[index];
+    picture.querySelectorAll('source[data-srcset]').forEach(source => {
+      source.srcset = source.dataset.srcset;
+      delete source.dataset.srcset;
+    });
+    const image = picture.querySelector('img');
     if (image.dataset.src) {
       image.src = image.dataset.src;
       image.srcset = image.dataset.srcset;

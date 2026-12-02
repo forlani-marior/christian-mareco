@@ -16,3 +16,6 @@
 .hero-carousel-pause[aria-pressed=true] .hero-pause-icon{display:none}
 .hero-carousel-arrow:focus-visible,.hero-carousel-pause:focus-visible{outline:2px solid white;outline-offset:4px}
 @media(max-width:760px){.hero-carousel-arrow{top:auto;bottom:100px;width:42px;height:42px}.hero-prev{left:24px}.hero-next{right:24px}.hero-carousel-status{left:50%;right:auto;bottom:103px;transform:translateX(-50%)}.hero-slide img{object-position:center}.hero .hero-bottom{bottom:25px}}
+
+/* Mobile crops use original photos instead of enlarged gallery thumbnails. */
+@media(max-width:760px){.hero-media .hero-slide img{transform:none!important;will-change:auto;object-position:center}}
