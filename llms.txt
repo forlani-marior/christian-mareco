@@ -22,4 +22,3 @@ Zonas de atención: Cariló, Pinamar Centro, Pinamar Norte y zonas aledañas. Pa
 ## Fotografías y videos de trabajos
 La galería del sitio contiene 17 fotografías y tres videos compartidos por Christian. Se incluyen imágenes de La Herradura, Pinamar, y piletas con distintos diseños, jardines y decks. Las ubicaciones que no están confirmadas no se atribuyen a una localidad.
 - [Galería de trabajos](https://christianmareco.vercel.app/#trabajos)
-- [Instagram de Christian Mareco](https://www.instagram.com/christian_mareco95/)
