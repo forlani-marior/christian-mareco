@@ -11,3 +11,9 @@
 .brand-logo{width:64px;height:64px;object-fit:contain;flex:none}.zone-list{list-style:none;padding:0;margin:0}.zone-list li{font-size:28px;font-weight:500;letter-spacing:-.03em;padding:15px 0;border-bottom:1px solid #b1cdc4}.zone-list li:first-child{padding-top:0}.footer-top .brand-logo{width:58px;height:58px}@media(max-width:760px){.brand-logo{width:53px;height:53px}.brand>span{font-size:20px}.hero .eyebrow{font-size:10px;letter-spacing:.12em}.zone-list li{font-size:25px}}
 
 .services-layout>*,.zones-layout>*,.faq>*,.contact-layout>*{min-width:0}@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}.faq-heading h2{font-size:clamp(34px,9vw,44px)}.desktop-break{display:none}}
+
+/* Identidad CM: archivos originales, proporciones conservadas. */
+.brand-logo{border-radius:8px}
+.footer-top .brand-full{white-space:normal;flex-shrink:0}
+.brand-full img{display:block;width:280px;max-width:100%;height:auto;border-radius:8px}
+@media(max-width:600px){.brand-full img{width:240px}}
