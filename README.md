@@ -14,6 +14,6 @@ Subí el contenido de este repositorio a la raíz del alojamiento que elijas. El
 
 ## Dominio y SEO
 
-Antes de publicar en otro dominio, reemplazá `https://christianmareco.vercel.app` por la URL definitiva en `index.html`, `sitemap.xml`, `robots.txt` y `llms.txt`. Esto actualiza las referencias canónicas, Open Graph, los datos estructurados y el sitemap.
+Antes de publicar en otro dominio, reemplazá `https://www.cmpiletaspinamar.com.ar` por la URL definitiva en `index.html`, `sitemap.xml`, `robots.txt` y `llms.txt`. Esto actualiza las referencias canónicas, Open Graph, los datos estructurados y el sitemap.
 
 El repositorio contiene únicamente los archivos del sitio y esta documentación. No se incluyen workflows de GitHub Actions ni configuración de GitHub Pages.

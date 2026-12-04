@@ -3,7 +3,7 @@
 > Servicio de mantenimiento de piletas, pintura e hidrolavado. Responsable: Christian Mareco.
 
 ## Sitio y contacto
-- [Información y servicios](https://christianmareco.vercel.app/)
+- [Información y servicios](https://www.cmpiletaspinamar.com.ar/)
 - WhatsApp: +54 9 2267 44-1673
 - Correo: christian.mareco95@gmail.com
 
@@ -21,4 +21,4 @@ Zonas de atención: Cariló, Pinamar Centro, Pinamar Norte y zonas aledañas. Pa
 
 ## Fotografías y videos de trabajos
 La galería del sitio contiene 17 fotografías y tres videos compartidos por Christian. Se incluyen imágenes de La Herradura, Pinamar, y piletas con distintos diseños, jardines y decks. Las ubicaciones que no están confirmadas no se atribuyen a una localidad.
-- [Galería de trabajos](https://christianmareco.vercel.app/#trabajos)
+- [Galería de trabajos](https://www.cmpiletaspinamar.com.ar/#trabajos)
